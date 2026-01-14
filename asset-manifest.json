@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Roller-Demonstration/static/css/main.32e17db3.css",
-    "main.js": "/Roller-Demonstration/static/js/main.c90ad135.js",
+    "main.js": "/Roller-Demonstration/static/js/main.a77ebee8.js",
     "static/media/lamination.png": "/Roller-Demonstration/static/media/lamination.987e201fdacb3551c3de.png",
     "static/media/Roboto-Medium.woff": "/Roller-Demonstration/static/media/Roboto-Medium.b14ca2d2b289afceb0b0.woff",
     "static/media/Roboto-Black.woff": "/Roller-Demonstration/static/media/Roboto-Black.88d7f1b3ca9a9494d8e3.woff",
@@ -38,10 +38,10 @@
     "static/media/accordion_arrow.svg": "/Roller-Demonstration/static/media/accordion_arrow.af760a8c11b30beec9c35e150d2f4a5a.svg",
     "static/media/close_svg.svg": "/Roller-Demonstration/static/media/close_svg.367d78bcbb47c1bd137326df2e14d286.svg",
     "main.32e17db3.css.map": "/Roller-Demonstration/static/css/main.32e17db3.css.map",
-    "main.c90ad135.js.map": "/Roller-Demonstration/static/js/main.c90ad135.js.map"
+    "main.a77ebee8.js.map": "/Roller-Demonstration/static/js/main.a77ebee8.js.map"
   },
   "entrypoints": [
     "static/css/main.32e17db3.css",
-    "static/js/main.c90ad135.js"
+    "static/js/main.a77ebee8.js"
   ]
 }
